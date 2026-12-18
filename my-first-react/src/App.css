@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+}
+
+.website {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Navigation bar */
+
+.navbar {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10%;
+}
+
+.navbar h2 {
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 13px;
+}
+
+.demo-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Team section */
+
+.team-section {
+  max-width: 1000px;
+  margin: 55px auto;
+  padding: 0 20px;
+}
+
+.team-section h2 {
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Employee cards */
+
+.team-card {
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 20px;
+  min-height: 300px;
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px #ddd;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 8px;
+}
+
+.team-card h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.team-card p {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.6;
+  min-height: 40px;
+}
+
+/* Social icons */
+
+.social {
+  display: flex;
+  gap: 15px;
+  margin: 12px 0;
+}
+
+.social a {
+  text-decoration: none;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Book button */
+
+.team-card button {
+  background: black;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.team-card button:hover {
+  background: #444;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 15px 5%;
+    flex-wrap: wrap;
+    height: auto;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .team-container {
+    grid-template-columns: 1fr;
+  }
+
+  .team-card {
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+  }
+}
